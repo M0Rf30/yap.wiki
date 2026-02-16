@@ -1,4 +1,4 @@
-# Yap - Yet Another Packager
+<!-- # Yap - Yet Another Packager -->
 
 Yap builds `.deb`, `.rpm`, `.pkg.tar.zst`, and `.apk` packages from a single
 PKGBUILD specification. It uses Arch Linux's PKGBUILD format and runs on any
