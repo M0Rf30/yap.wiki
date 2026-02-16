@@ -65,6 +65,17 @@ See [The PKGBUILD](PKGBUILD) for an introduction to the format.
 | Local file | relative path | `"my-config.conf"` |
 | Custom name | `filename::url` | `"source.tar.gz::https://example.com/v1.tar.gz"` |
 
+### Authentication
+
+Git sources support SSH key-based authentication for private repositories. When
+cloning requires authentication, yap automatically falls back to SSH using the
+key at `~/.ssh/id_rsa`. If the key is protected by a passphrase, provide it with
+the `--ssh-password` / `-p` CLI flag.
+
+No other authentication method is currently supported. HTTP/HTTPS and FTP
+sources are fetched with an unauthenticated client -- there is no support for
+HTTP Basic Auth, Bearer tokens, `.netrc`, or credential helpers.
+
 ## Example
 
 ```sh
