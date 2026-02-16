@@ -23,23 +23,23 @@ on a directory containing a PKGBUILD.
 
 ## Fields
 
-| Field | Type | Required | Description |
-| --- | --- | --- | --- |
-| `name` | string | yes | Project name |
-| `description` | string | yes | Project description |
-| `buildDir` | string | yes | Working directory for builds |
-| `output` | string | yes | Directory where built packages are placed |
-| `projects` | array | yes | Ordered list of packages to build |
+| Field         | Type   | Required | Description                               |
+| ------------- | ------ | -------- | ----------------------------------------- |
+| `name`        | string | yes      | Project name                              |
+| `description` | string | yes      | Project description                       |
+| `buildDir`    | string | yes      | Working directory for builds              |
+| `output`      | string | yes      | Directory where built packages are placed |
+| `projects`    | array  | yes      | Ordered list of packages to build         |
 
 ### Project Entry
 
 Each entry in the `projects` array corresponds to a subdirectory containing a
 PKGBUILD.
 
-| Field | Type | Required | Description |
-| --- | --- | --- | --- |
-| `name` | string | yes | Subdirectory name containing the PKGBUILD. Must not start with `.` or `./` |
-| `install` | bool | no | Install the package after building (default: `false`) |
+| Field     | Type   | Required | Description                                                                |
+| --------- | ------ | -------- | -------------------------------------------------------------------------- |
+| `name`    | string | yes      | Subdirectory name containing the PKGBUILD. Must not start with `.` or `./` |
+| `install` | bool   | no       | Install the package after building (default: `false`)                      |
 
 ## Build Order and Dependencies
 

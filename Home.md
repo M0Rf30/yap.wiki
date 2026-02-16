@@ -24,7 +24,7 @@ sudo mv yap /usr/local/bin/
        └── PKGBUILD
    ```
 
-2. Build packages:
+1. Build packages:
 
    ```sh
    # Build for a specific distro
@@ -34,7 +34,7 @@ sudo mv yap /usr/local/bin/
    yap build /path/to/myproject
    ```
 
-3. Built packages are placed in the output directory defined in `yap.json`.
+1. Built packages are placed in the output directory defined in `yap.json`.
 
 ## Wiki Pages
 

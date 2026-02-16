@@ -7,24 +7,24 @@ These variables are set automatically during the build and available in
 
 ### Directory Variables
 
-| Variable | Description |
-| --- | --- |
-| `$srcdir` | Source directory where all sources are downloaded and extracted |
-| `$pkgdir` | Package root directory. Install files here in `package()` |
-| `$startdir` | Directory containing the PKGBUILD |
+| Variable    | Description                                                     |
+| ----------- | --------------------------------------------------------------- |
+| `$srcdir`   | Source directory where all sources are downloaded and extracted |
+| `$pkgdir`   | Package root directory. Install files here in `package()`       |
+| `$startdir` | Directory containing the PKGBUILD                               |
 
 ### Package Metadata
 
 The following PKGBUILD fields are also exported as environment variables:
 
-| Variable | Description |
-| --- | --- |
-| `$pkgname` | Package name |
-| `$pkgver` | Package version |
-| `$pkgrel` | Package release number |
-| `$epoch` | Package epoch |
-| `$maintainer` | Package maintainer |
-| `$url` | Upstream URL |
+| Variable      | Description            |
+| ------------- | ---------------------- |
+| `$pkgname`    | Package name           |
+| `$pkgver`     | Package version        |
+| `$pkgrel`     | Package release number |
+| `$epoch`      | Package epoch          |
+| `$maintainer` | Package maintainer     |
+| `$url`        | Upstream URL           |
 
 ## Custom Variables *(since v1.48)*
 

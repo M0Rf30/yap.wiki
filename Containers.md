@@ -7,13 +7,13 @@ packages for a given distribution. The images work with both Docker and Podman.
 
 Images are published to Docker Hub as `m0rf30/yap-<target>`:
 
-| Image | Distribution |
-| --- | --- |
-| `m0rf30/yap-alpine` | Alpine Linux |
-| `m0rf30/yap-arch` | Arch Linux |
-| `m0rf30/yap-rocky-8` | Rocky Linux 8 |
-| `m0rf30/yap-rocky-9` | Rocky Linux 9 |
-| `m0rf30/yap-rocky-10` | Rocky Linux 10 |
+| Image                     | Distribution       |
+| ------------------------- | ------------------ |
+| `m0rf30/yap-alpine`       | Alpine Linux       |
+| `m0rf30/yap-arch`         | Arch Linux         |
+| `m0rf30/yap-rocky-8`      | Rocky Linux 8      |
+| `m0rf30/yap-rocky-9`      | Rocky Linux 9      |
+| `m0rf30/yap-rocky-10`     | Rocky Linux 10     |
 | `m0rf30/yap-ubuntu-focal` | Ubuntu 20.04 Focal |
 | `m0rf30/yap-ubuntu-jammy` | Ubuntu 22.04 Jammy |
 | `m0rf30/yap-ubuntu-noble` | Ubuntu 24.04 Noble |
