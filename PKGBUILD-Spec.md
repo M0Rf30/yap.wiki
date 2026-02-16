@@ -1,4 +1,4 @@
-# Spec File - the PKGBUILD
+<!-- # Spec File - the PKGBUILD -->
 
 Complete reference of all supported fields and functions.
 See [The PKGBUILD](PKGBUILD) for an introduction to the format.

@@ -8,7 +8,7 @@
 **[The PKGBUILD](PKGBUILD)**
 
 - [Format](Format)
-- [Spec File](Spec-file-‐-the-PKGBUILD)
+- [PKGBUILD Spec](PKGBUILD-Spec)
 - [Variables](Variables)
 - [Directives](Directives)
 

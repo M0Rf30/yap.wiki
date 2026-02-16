@@ -48,7 +48,7 @@ top:
 ## Subsections
 
 - [Format](Format) -- PKGBUILD syntax (strings, arrays, functions)
-- [Spec File](Spec-file-‐-the-PKGBUILD) -- Complete field and function reference
+- [PKGBUILD Spec](PKGBUILD-Spec) -- Complete field and function reference
 - [Variables](Variables) -- Built-in variables, custom variables, and helper functions
 - [Directives](Directives) -- Distro-specific overrides
 
