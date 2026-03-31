@@ -25,6 +25,7 @@
 | `--ssh-password` | `-p`  | SSH password for private Git repos        |
 | `--from`         |       | Build starting from a specific package    |
 | `--to`           |       | Build until a specific package            |
+| `--only`         |       | Comma-separated list of project names to build (filters yap.json) |
 | `--zap`          | `-z`  | Remove entire staging dir before building |
 
 ## Usage
@@ -39,6 +40,12 @@ Auto-detect the distribution from the current system:
 
 ```sh
 yap build /path/to/project
+```
+
+Build only specific packages from a multi-project yap.json:
+
+```sh
+yap build ubuntu-noble /path/to/project --only pkga,pkgc
 ```
 
 Install base development packages before building:
